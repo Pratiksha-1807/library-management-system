@@ -53,4 +53,5 @@ CONSTRAINT chk_fines_paid_status
 CONSTRAINT chk_fines_amount
     CHECK (amount > 0)
 );
+
         
